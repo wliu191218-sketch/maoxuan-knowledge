@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f3ea" />
+    <title>毛选知识库</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="知识库导航">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">知</div>
+          <div>
+            <h1>毛选知识库</h1>
+            <p>阅读、检索与复习</p>
+          </div>
+        </div>
+
+        <label class="search-box">
+          <span>搜索</span>
+          <input id="searchInput" type="search" placeholder="文章、概念、关键词" autocomplete="off" />
+        </label>
+
+        <nav class="category-tabs" id="categoryTabs" aria-label="分类"></nav>
+        <div class="doc-list" id="docList" aria-label="文章列表"></div>
+      </aside>
+
+      <main class="reader">
+        <header class="reader-top">
+          <button class="nav-toggle" id="navToggle" type="button" aria-label="打开目录">目录</button>
+          <div class="reader-meta">
+            <span id="currentCategory">知识库</span>
+            <strong id="currentTitle">总目录</strong>
+          </div>
+          <button class="install-button" id="installButton" type="button" hidden>安装</button>
+        </header>
+
+        <section class="overview" id="overview">
+          <div>
+            <p class="eyebrow">Knowledge Base</p>
+            <h2>把零散笔记变成能随身查阅的学习系统</h2>
+          </div>
+          <div class="stats" id="stats"></div>
+        </section>
+
+        <article class="markdown-body" id="content" tabindex="-1"></article>
+      </main>
+    </div>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
+
